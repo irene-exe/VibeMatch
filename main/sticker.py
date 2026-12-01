@@ -11,7 +11,7 @@ def retrive_sticker_data():
     with open("retrival.json", "r", encoding="utf-8") as file:
         data = json.load(file)
     
-def recommendation():
+def recommendation(text_msg):
     global data
     for sticker in data:
         # disjoint is used bc it's the fastest way to compare whether 2 lists have similar items
@@ -22,8 +22,9 @@ def recommendation():
 
 
 def main():
+    retrive_sticker_data()
     while True:
-        text_msg = set(str(input("text message: ")).split(" "))
+        text_msg = str(input("text message: ")).strip().lower()
         print(text_msg)
 
         if (not data):
@@ -31,17 +32,13 @@ def main():
         elif (not text_msg):
             print("please enter a valid text: ")
         else:
+            text_msg = set(text_msg.split())
             break
+    
+    recommendation(text_msg)
+    
 
 # automatic/standard entry point if the file is directly executed
 if __name__ == "__main__":
     main()
 
-'''
-Understanding check: Why should the data-loading function be separate from the recommendation function?
-
-they should be separate because the recommendation depends on the results of the loaded data, which means 
-you should have the functions run sequentially, not concurrently (are these the correct terms). also,
-they complete 2 different functionalities, and in order to maintain clarity, they should be separated so
-during testing and future updates, it is clear what does what.
-'''
