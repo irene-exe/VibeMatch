@@ -1,0 +1,552 @@
+[
+    {
+        "id": "joyous-emoji",
+        "description": "A cheerful and happy cat that represents joy and excitement.",
+        "tags": [
+            "happy",
+            "excited",
+            "cheerful"
+        ],
+        "asset_path": "joyous.jpg",
+        "timestamp": "11:00:22"
+    },
+    {
+        "id": "calm-vibes",
+        "description": "A serene and peaceful landscape that evokes a sense of calm and tranquility.",
+        "tags": [
+            "peaceful",
+            "relaxed",
+            "serene"
+        ],
+        "asset_path": "calm.jpg",
+        "timestamp": "14:30:45"
+    },
+    {
+        "id": "sad-mood",
+        "description": "A lonely and melancholic scene that captures a sense of sadness and longing.",
+        "tags": [
+            "sad",
+            "lonely",
+            "melancholic"
+        ],
+        "asset_path": "sad.jpg",
+        "timestamp": "09:15:10"
+    },
+    {
+        "id": "energetic-spirit",
+        "description": "A vibrant and lively image that embodies energy and motivation.",
+        "tags": [
+            "energetic",
+            "motivated",
+            "enthusiastic"
+        ],
+        "asset_path": "energetic.jpg",
+        "timestamp": "16:45:30"
+    },
+    {
+        "id": "cozy-feeling",
+        "description": "A warm and inviting scene that creates a cozy and comfortable atmosphere.",
+        "tags": [
+            "cozy",
+            "warm",
+            "comfortable"
+        ],
+        "asset_path": "cozy.jpg",
+        "timestamp": "20:10:55"
+    },
+    {
+        "id": "confetti-raccoon",
+        "description": "A raccoon blasts a confetti cannon to celebrate someone landing a new job or sharing exciting news.",
+        "tags": [
+            "congratulations",
+            "celebration",
+            "excited"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "graduation-owl",
+        "description": "An owl in a graduation cap throws its diploma in the air to celebrate finishing school.",
+        "tags": [
+            "graduation",
+            "congratulations",
+            "proud"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "birthday-axolotl",
+        "description": "An axolotl holds up a birthday cupcake with candles and beams at the guest of honor.",
+        "tags": [
+            "birthday",
+            "celebration",
+            "happy"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "victory-frog",
+        "description": "A frog raises a tiny trophy after winning a game or finally reaching a goal.",
+        "tags": [
+            "victory",
+            "achievement",
+            "celebration"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "fireworks-fox",
+        "description": "A fox cheers under fireworks and blows a party horn to welcome the new year.",
+        "tags": [
+            "new year",
+            "celebration",
+            "excited"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "blanket-bear-hug",
+        "description": "A bear opens its arms for a gentle hug when a friend is feeling lonely or upset.",
+        "tags": [
+            "comfort",
+            "hug",
+            "support"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "cheerleader-gecko",
+        "description": "A gecko shakes pom-poms to encourage someone before a difficult interview or exam.",
+        "tags": [
+            "encouragement",
+            "good luck",
+            "support"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "proud-penguin",
+        "description": "A penguin smiles and wipes away a happy tear to show how proud it is of a friend's progress.",
+        "tags": [
+            "proud",
+            "support",
+            "achievement"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "rainy-window-rabbit",
+        "description": "A rabbit watches rain run down a window, quietly sharing someone's sadness after disappointing news.",
+        "tags": [
+            "sad",
+            "disappointed",
+            "empathy"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "tissue-otter",
+        "description": "An otter offers a box of tissues and sits close when someone needs to cry.",
+        "tags": [
+            "sad",
+            "comfort",
+            "empathy"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "laughing-seal",
+        "description": "A seal rolls onto its back laughing so hard that tears stream down its cheeks.",
+        "tags": [
+            "laughing",
+            "funny",
+            "amused"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "pun-duck",
+        "description": "A duck gives a knowing wink and a finger-gun gesture after delivering a terrible pun.",
+        "tags": [
+            "pun",
+            "humor",
+            "playful"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "slow-clap-sloth",
+        "description": "A sloth claps very slowly with a deadpan face after a spectacularly bad idea.",
+        "tags": [
+            "sarcasm",
+            "slow clap",
+            "deadpan"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "popcorn-panda",
+        "description": "A panda pulls out popcorn and settles in to watch an argument or an unfolding bit of drama.",
+        "tags": [
+            "drama",
+            "popcorn",
+            "curious"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "teasing-kitten",
+        "description": "A kitten sticks out its tongue and hides behind a cushion after gently teasing a friend.",
+        "tags": [
+            "teasing",
+            "playful",
+            "mischievous"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "shocked-meerkat",
+        "description": "A meerkat freezes with wide eyes and drops its mug after hearing unexpected news.",
+        "tags": [
+            "surprised",
+            "shocked",
+            "disbelief"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "puzzled-turtle",
+        "description": "A turtle tilts its head under floating question marks after reading a confusing explanation.",
+        "tags": [
+            "confused",
+            "clarification",
+            "puzzled"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "dramatic-gasp-octopus",
+        "description": "An octopus covers its mouth with several arms in an exaggerated gasp of astonishment.",
+        "tags": [
+            "surprised",
+            "gasp",
+            "dramatic"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "skeptical-llama",
+        "description": "A llama raises one eyebrow and leans back as if it doubts a claim.",
+        "tags": [
+            "skeptical",
+            "doubt",
+            "side eye"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "worried-hamster",
+        "description": "A hamster nibbles nervously on a sleeve while waiting for an important result.",
+        "tags": [
+            "worried",
+            "anxious",
+            "waiting"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "thankful-bee",
+        "description": "A bee delivers a small bouquet with a grateful smile to thank someone for helping out.",
+        "tags": [
+            "thanks",
+            "gratitude",
+            "appreciation"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "grateful-elephant",
+        "description": "An elephant bows and offers a heart to show deep appreciation for a thoughtful favor.",
+        "tags": [
+            "thanks",
+            "gratitude",
+            "heartfelt"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "welcome-capybara",
+        "description": "A capybara opens a door and waves a new arrival inside with a friendly smile.",
+        "tags": [
+            "welcome",
+            "greeting",
+            "friendly"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "good-morning-sparrow",
+        "description": "A sparrow greets the sunrise with a steaming mug and a cheerful morning wave.",
+        "tags": [
+            "good morning",
+            "greeting",
+            "cheerful"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "good-night-koala",
+        "description": "A koala in pajamas turns off its bedside lamp and waves goodnight.",
+        "tags": [
+            "good night",
+            "sleepy",
+            "farewell"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "sorry-hedgehog",
+        "description": "A hedgehog sheepishly offers an apology note after making a mistake or hurting someone's feelings.",
+        "tags": [
+            "sorry",
+            "apology",
+            "regret"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "forgiving-dog",
+        "description": "A dog gently pats a friend's shoulder and smiles to say that a small mistake is okay.",
+        "tags": [
+            "forgiveness",
+            "reassurance",
+            "kindness"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "thumbs-up-robot",
+        "description": "A robot gives a crisp thumbs-up to approve a plan or confirm that a message was understood.",
+        "tags": [
+            "approval",
+            "agreement",
+            "acknowledgment"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "stop-sign-crab",
+        "description": "A crab holds up a stop sign to decline an offer and set a clear boundary.",
+        "tags": [
+            "decline",
+            "boundary",
+            "disagreement"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "thinking-crow",
+        "description": "A crow taps its beak and weighs two options while deciding how to respond.",
+        "tags": [
+            "thinking",
+            "decision",
+            "uncertain"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "busy-ant",
+        "description": "An ant juggles a ringing phone and a pile of paperwork while trying to finish a deadline.",
+        "tags": [
+            "busy",
+            "overwhelmed",
+            "work"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "deadline-cheetah",
+        "description": "A cheetah sprints toward a finish line with a clock ticking down to a deadline.",
+        "tags": [
+            "deadline",
+            "urgent",
+            "hurry"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "teamwork-beavers",
+        "description": "Two beavers high-five after working together to finish building a dam.",
+        "tags": [
+            "teamwork",
+            "collaboration",
+            "achievement"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "on-my-way-snail",
+        "description": "A snail puts on a helmet and sets off with a backpack to signal that it is on its way.",
+        "tags": [
+            "on my way",
+            "travel",
+            "update"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "running-late-ostrich",
+        "description": "An ostrich rushes out the door with one shoe on while checking the time.",
+        "tags": [
+            "running late",
+            "hurry",
+            "update"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "exhausted-bat",
+        "description": "A bat slumps over a desk and can barely keep its eyes open after a long day.",
+        "tags": [
+            "tired",
+            "exhausted",
+            "sleepy"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "meditating-jellyfish",
+        "description": "A jellyfish floats with closed eyes in calm water and slowly lets go of tension.",
+        "tags": [
+            "relaxed",
+            "peaceful",
+            "calm"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "cozy-squirrel",
+        "description": "A squirrel wraps up in a knitted blanket and sips hot chocolate on a cold evening.",
+        "tags": [
+            "cozy",
+            "warm",
+            "relaxed"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "relieved-manatee",
+        "description": "A manatee breathes out and lets its shoulders drop when a stressful situation finally ends.",
+        "tags": [
+            "relieved",
+            "calm",
+            "reassurance"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "frustrated-goose",
+        "description": "A goose stomps and honks at a jammed printer after trying to fix it several times.",
+        "tags": [
+            "frustrated",
+            "annoyed",
+            "angry"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "awkward-chameleon",
+        "description": "A chameleon blends into the wall after telling a joke that nobody laughs at.",
+        "tags": [
+            "awkward",
+            "embarrassed",
+            "silence"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "blushing-moth",
+        "description": "A moth hides a blush behind its wings after receiving a sweet compliment.",
+        "tags": [
+            "blushing",
+            "flattered",
+            "shy"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "heart-eyes-red-panda",
+        "description": "A red panda hugs an oversized heart with starry eyes to express affection or delight.",
+        "tags": [
+            "love",
+            "affection",
+            "delighted"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "bored-lizard",
+        "description": "A lizard sprawls across a rock and yawns as it waits for something interesting to happen.",
+        "tags": [
+            "bored",
+            "waiting",
+            "impatient"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    },
+    {
+        "id": "hangry-shark",
+        "description": "A shark glares at an empty plate and rubs its stomach while waiting for lunch.",
+        "tags": [
+            "hungry",
+            "hangry",
+            "impatient"
+        ],
+        "asset_path": null,
+        "timestamp": "00:00:00"
+    }
+]
