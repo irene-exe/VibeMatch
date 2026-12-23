@@ -1,6 +1,11 @@
 node_modules/
 .env
 .DS_Store
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+embeddings.json
 
 
 
